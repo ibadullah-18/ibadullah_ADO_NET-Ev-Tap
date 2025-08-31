@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ibadullah_ADO_NET 01", "ibadullah_ADO_NET 01\ibadullah_ADO_NET 01.csproj", "{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ADO NET 01 EV TAP", "ADO NET 01 EV TAP", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ADO NET 03 ET TAP", "ADO NET 03 ET TAP", "{9B1B465A-0D3A-457E-AC67-FC22E24EDAF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADO NET 03 EV TAP", "ADO NET 03 EV TAP\ADO NET 03 EV TAP.csproj", "{1340CD10-2558-45DE-8A1E-6E7A43578A19}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ADO NET 05 EV TAP", "ADO NET 05 EV TAP", "{07C18DA0-2573-42B8-BB74-33E717C602B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADO NET 05 EV TAP", "ADO NET 05 EV TAP\ADO NET 05 EV TAP.csproj", "{E748CCBD-424C-4130-A5B4-A771CA6C362A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1340CD10-2558-45DE-8A1E-6E7A43578A19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1340CD10-2558-45DE-8A1E-6E7A43578A19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1340CD10-2558-45DE-8A1E-6E7A43578A19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1340CD10-2558-45DE-8A1E-6E7A43578A19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E748CCBD-424C-4130-A5B4-A771CA6C362A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E748CCBD-424C-4130-A5B4-A771CA6C362A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E748CCBD-424C-4130-A5B4-A771CA6C362A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E748CCBD-424C-4130-A5B4-A771CA6C362A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3D0EEBD1-E8E4-4C88-A7DB-58BC96F7D7D7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1340CD10-2558-45DE-8A1E-6E7A43578A19} = {9B1B465A-0D3A-457E-AC67-FC22E24EDAF1}
+		{E748CCBD-424C-4130-A5B4-A771CA6C362A} = {07C18DA0-2573-42B8-BB74-33E717C602B1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB622A56-A0F7-47B0-B3F5-EE7F8D4C98E9}
+	EndGlobalSection
+EndGlobal
